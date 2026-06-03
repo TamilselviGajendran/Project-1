@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABOKICHI — Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">ABO<span>KICHI</span></a>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="#" class="cart-info">Cart <span class="cart-badge" id="cart-badge">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="trust-bar">
+    <span>★ 100% Vegan</span>
+    <span>★ Keto-friendly</span>
+    <span>★ Non-GMO</span>
+    <span>★ Organic Miso</span>
+  </div>
+
+  <section class="container hero-sec" style="margin-top: 20px; border-radius: 8px; overflow: hidden;">
+    <div class="hero-content">
+      <h1>Nourish Yourself with Miso Goodness</h1>
+      <p>Handcrafted in small batches using authentic Japanese fermentation traditions. Pure, organic, and delicious.</p>
+      <a href="products.html" class="btn btn-primary">Shop Now</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800" alt="Miso Soup bowl">
+    </div>
+  </section>
+
+  <main class="container">
+    <h2 class="sec-title">Shop by Category</h2>
+    <div class="cat-grid">
+      <a href="products.html?category=okazu" class="cat-card">
+        <img src="assets/images/img1.png" alt="Okazu">
+        <div class="cat-card-overlay">
+          <h3>Okazu / Chili Miso</h3>
+        </div>
+      </a>
+      <a href="products.html?category=miso" class="cat-card">
+        <img src="assets/images/img11.png" alt="Miso Soup">
+        <div class="cat-card-overlay">
+          <h3>Miso Soup Set</h3>
+        </div>
+      </a>
+      <a href="products.html?category=matcha" class="cat-card">
+        <img src="assets/images/matcha.png" alt="Matcha">
+        <div class="cat-card-overlay">
+          <h3>Matcha Collection</h3>
+        </div>
+      </a>
+    </div>
+    
+    <h2 class="sec-title">Featured Products</h2>
+    <div class="grid" id="featured-grid"></div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 ABOKICHI. Crafted with love & tradition.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js?v=3"></script>
+</body>
+
+</html>

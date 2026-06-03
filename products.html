@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABOKICHI — Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">ABO<span>KICHI</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Shop</a>
+        <a href="#" class="cart-info">Cart <span class="cart-badge" id="cart-badge">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container listing-layout">
+    
+    <aside class="filters-col" id="filter-panel">
+      <h3>Filter By</h3>
+      <div class="filter-group">
+        <h4>Product Type</h4>
+        <label><input type="checkbox" class="filter-type" value="single"> Single Pack</label>
+        <label><input type="checkbox" class="filter-type" value="multi"> Multi Set</label>
+      </div>
+      <div class="filter-group">
+        <h4>Min Rating</h4>
+        <label><input type="radio" name="rating" class="filter-rating" value="5"> ★★★★★ (5 Stars)</label>
+        <label><input type="radio" name="rating" class="filter-rating" value="4"> ★★★★☆ (4+ Stars)</label>
+        <label><input type="radio" name="rating" class="filter-rating" value="3"> ★★★☆☆ (3+ Stars)</label>
+      </div>
+    </aside>
+
+    <section>
+      <div class="controls">
+        <button id="toggle-filter-btn" class="btn btn-outline">Filters</button>
+        <select id="sort-select">
+          <option value="default">Sort By</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating">Top Rated</option>
+        </select>
+      </div>
+      <div class="grid" id="product-grid">
+      </div>
+    </section>
+</main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 ABOKICHI. Crafted with love & tradition.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js?v=2"></script>
+</body>
+</html>

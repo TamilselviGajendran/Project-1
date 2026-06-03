@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABOKICHI — Product Detail</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">ABO<span>KICHI</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Shop</a>
+        <a href="#" class="cart-info">Cart <span class="cart-badge" id="cart-badge">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container detail-grid">
+    
+    <div class="detail-gallery">
+      <img id="detail-main-img" src="" alt="Main product image">
+      <div class="thumbs-row" id="detail-thumbs">
+      </div>
+    </div>
+
+    <div class="detail-info">
+      <h1 id="detail-title">Product Title</h1>
+      <div class="stars" id="detail-stars">★★★★★</div>
+      <p class="price" id="detail-price">$0.00</p>
+      <p style="color: var(--gray); margin-bottom: 20px;">
+        Handcrafted with authentic organic ingredients. No artificial colors, preservatives, or MSG. Enjoy rich, natural Japanese umami flavor.
+      </p>
+
+      <div class="actions-row">
+        <button id="add-to-cart-btn" class="btn btn-outline">Add to Cart</button>
+        <button id="buy-now-btn" class="btn btn-primary">Buy Now</button>
+      </div>
+
+      <div class="tabs">
+        <div class="tab-header">
+          <button class="tab-btn active" data-tab="tab-desc">Description</button>
+          <button class="tab-btn" data-tab="tab-reviews">Reviews</button>
+        </div>
+        <div id="tab-desc" class="tab-pane active">
+          <p>This premium quality product is slow-fermented in small batches to preserve its natural flavors. Perfect as a marinade, spread, or broth base.</p>
+        </div>
+        <div id="tab-reviews" class="tab-pane">
+          <p><strong>Kenji S.</strong> — ★★★★★<br>The taste is absolutely authentic. Reminds me of traditional home cooking in Kyoto!</p>
+          <p style="margin-top: 10px;"><strong>Emily M.</strong> — ★★★★☆<br>Very versatile and full of flavor. A pantry staple.</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 ABOKICHI. Crafted with love & tradition.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js?v=3"></script>
+</body>
+</html>
